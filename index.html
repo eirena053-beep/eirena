@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eirena | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.54/build/spline-viewer.js"></script>
+</head>
+<body>
+
+   <div class="spline-bg">
+    <spline-viewer url="https://prod.spline.design/rUv2t1DV1OXzvqHx/scene.splinecode" hint="none" loading-library="lazy"></spline-viewer>
+   </div>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="#home" class="logo-text">EirenaCr</a>
+            <a href="#portfolio" class="beige-btn">Portfolio</a>
+            <a href="#about" class="beige-btn">About me</a>
+        </div>
+        <div class="nav-right">
+            <div class="socials">
+                <a href="https://www.instagram.com/stone.of.mind?igsh=MTVicGlzZndkajM1NA%3D%3D&utm_source=qr"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@eirenacresswell?_r=1&_t=ZN-93SEMO4cN0g"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <button class="menu-toggle" id="menuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="section">
+        <main class="hero">
+            <h1 class="stretched-text">EIRENA</h1>
+            <div class="designer-photo-container">
+                <img src="designer.png" alt="Designer" class="designer-photo">
+                <div class="pointer-badge">Your Designer</div>
+                <svg class="circle-svg" viewBox="0 0 100 100">
+                    <defs>
+                        <filter id="chalk" x="-10%" y="-10%" width="120%" height="120%">
+                            <feTurbulence type="fractalNoise" baseFrequency="5" numOctaves="9" result="noise" />
+                            <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" />
+                        </filter>
+                    </defs>
+                    <circle class="main-circle" cx="50" cy="50" r="45" />
+                </svg>
+            </div>
+        </main>
+    </section>
+
+    <section id="portfolio" class="section">
+        <h2 class="section-title">My Portfolio</h2>
+        <div class="portfolio-grid">
+            <a href="1.pdf" target="_blank" class="port-item"><img src="p1.png"> <div class="mask"><span>Game design</span></div></a>
+            <a href="p2.jpg" target="_blank" class="port-item"><img src="p2.jpg"> <div class="mask"><span>Postcard design</span></div></a>
+            <a href="p3.jpg" target="_blank" class="port-item"><img src="p3.jpg"> <div class="mask"><span>Postcard design</span></div></a>
+            <a href="4.pdf" target="_blank" class="port-item"><img src="p4.png"> <div class="mask"><span>Pictograms design</span></div></a>
+            <a href="5.pdf" target="_blank" class="port-item"><img src="p5.png"> <div class="mask"><span>Poster design</span></div></a>
+            <a href="6.pdf" target="_blank" class="port-item"><img src="p6.png"> <div class="mask"><span>Vinyl design</span></div></a>
+            <a href="7.pdf" target="_blank" class="port-item"><img src="p7.png"> <div class="mask"><span>Animofest poster</span></div></a>
+            <a href="8.png" target="_blank" class="port-item"><img src="8.png"> <div class="mask"><span>Logo design</span></div></a>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box">
+            <p>I believe that great design isn’t just seen - it’s felt. My work is a balance between warm minimalism and modern edge.
+
+From conceptual branding to digital interfaces, I focus on creating a sense of harmony and premium quality. My goal is to craft designs that resonate, inspire, and endure.</p>
+        </div>
+    </section>
+
+    <div class="side-panel" id="sidePanel">
+        <nav class="panel-nav">
+            <a href="#home">Main page</a>
+            <a href="#portfolio">My portfolio</a>
+            <a href="#about">About designer</a>
+            <a href="#" id="contactBtn">Contact</a>
+        </nav>
+    </div>
+
+    <div class="contact-card" id="contactCard">
+        <span class="close-card">&times;</span>
+        <div class="contact-content">
+            <a href="https://www.tiktok.com/@eirenacresswell?_r=1&_t=ZN-93SEMO4cN0g" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.instagram.com/stone.of.mind?igsh=MTVicGlzZndkajM1NA%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <p>eirena053@gmail.com</p>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
